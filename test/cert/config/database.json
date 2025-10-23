@@ -1,0 +1,9 @@
+{
+  "kuaimajs": {
+    "DB_HOST": "localhost",
+    "DB_PORT": 5432,
+    "DB_USER": "kuaimajs",
+    "DB_PASS": "12345678",
+    "DB_NAME": "kuaimajs"
+  }
+}

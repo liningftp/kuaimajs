@@ -1,0 +1,63 @@
+{
+  "name": "kuaimajs",
+  "version": "0.0.3",
+  "main": "./src",
+  "type": "module",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "dev": "echo Please run \"npm run test\" && exit 1",
+    "test": "rimraf ./dist-test && cross-env NODE_ENV=development rollup -c rollup.config.test.js && node ./dist-test/main.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./common/*": "./src/common/*.js",
+    "./common/**/*": "./src/common/**/*.js",
+    "./core": "./src/core/index.js",
+    "./core/controller": "./src/core/controller/index.js",
+    "./core/router": "./src/core/router/index.js",
+    "./core/service": "./src/core/service/index.js",
+    "./security/*": "./src/security/*.js",
+    "./utils/*": "./src/utils/*.js",
+    "./utils/**/*": "./src/utils/**/*.js"
+  },
+  "engines": {
+    "node": ">=6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liningftp/kuaimajs.git"
+  },
+  "keywords": [],
+  "author": "Ningli <liningftp@qq.com>",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "ai-uuid-v7": "^1.2.1",
+    "bowser": "^2.11.0",
+    "croner": "^9.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "log4js": "^4.5.1",
+    "moment": "^2.30.1",
+    "moment-timezone": "^0.5.45",
+    "nanoid": "^5.0.7",
+    "pg": "^8.13.1",
+    "postgres-array": "^3.0.2",
+    "qs": "^6.13.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-alias": "^5.1.0",
+    "@rollup/plugin-commonjs": "^26.0.1",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-replace": "^6.0.1",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "rimraf": "^6.0.1",
+    "rollup": "^4.42.0",
+    "rollup-plugin-copy": "^3.5.0"
+  }
+}
